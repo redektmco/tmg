@@ -10,7 +10,7 @@ Você não precisa mexer em mais nada para trocar textos, telefone ou fotos.
 3. Troque **só o texto entre aspas do lado direito**. Exemplo:
    `"contato": "Rodrigo"` → `"contato": "Rodrigo Cleim"`
 4. Role até o fim e clique em **Commit changes**. Deixe marcado "Commit directly to the main branch".
-5. Em 1 a 2 minutos o site atualiza sozinho na Vercel.
+5. Em 1 a 2 minutos a cópia na Vercel atualiza sozinha. Para a mudança chegar em tmgdistribuidora.com.br (Hostinger), peça para republicar o site.
 
 Cuidados:
 - Não apague aspas, vírgulas, chaves `{ }` ou colchetes `[ ]`.
